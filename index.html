@@ -16,38 +16,42 @@
 <body>
     <main class="min-h-screen w-full google-sans">
         <section class="bg-gray-50">
-            <section class="p-5 flex justify-between">
+            <!--HEADER-->
+            <section class="px-15 py-5 flex justify-between">
                 <div class="flex items-center gap-10">
                     <div class="font-bold flex flex-row items-center gap-1 text-xl text-blue-600"><img
-                            src="assets/images/Screenshot_24-11-2026_112336_www.bing.com.jpeg" class="h-8 w-8"
-                            alt="">cowrywise
+                            src="assets/images/Screenshot_24-11-2026_112336_www.bing.com.jpeg" class="h-8 w-8" alt=""><a
+                            href="https://cowrywise.com/">cowrywise</a>
                     </div>
                     <div class="gap-10 flex flex-row">
                         <div class="flex flex-row gap-2">
-                            <div class="text-gray-400 font-semibold">Personal</div>
+                            <div class="text-gray-400 font-semibold hover:text-black">Personal</div>
                             <div class="text-gray-400">∨</div>
                         </div>
                         <div class="flex flex-row gap-2">
-                            <div class="text-gray-400 font-semibold">Business</div>
+                            <div class="text-gray-400 font-semibold hover:text-black">Business</div>
                             <div class="text-gray-400">∨</div>
                         </div>
                         <div class="flex flex-row gap-2">
-                            <div class="text-gray-400 font-semibold">Developer</div>
+                            <div class="text-gray-400 font-semibold hover:text-black">Developer</div>
                             <div class="text-gray-400">∨</div>
                         </div>
                         <div class="flex flex-row gap-2">
-                            <div class="text-gray-400 font-semibold">Learn</div>
+                            <div class="text-gray-400 font-semibold hover:text-black">Learn</div>
                             <div class="text-gray-400">∨</div>
                         </div>
                     </div>
                 </div>
                 <div class="flex flex-row gap-5 items-center">
-                    <div class="text-blue-600 font-bold">Log in</div>
+                    <div class="text-blue-600 font-bold"><a href="https://my.cowrywise.com/login">Log in</a></div>
                     <button
-                        class="text-white shadow-lg shadow-blue-200 font-bold bg-blue-600 rounded-lg py-2.5 px-5">Sign
-                        up for free</button>
+                        class="text-white shadow-lg shadow-blue-200 font-bold bg-blue-600 rounded-lg py-2.5 px-5 hover:shadow-none"><a
+                            href="https://my.cowrywise.com/signup">Sign up for free</a>
+                    </button>
                 </div>
             </section>
+
+            <!--HERO SECTION-->
             <section>
                 <div class="h-115 w-full" style="background-image: url('./assets/images/bg-lines.svg');
                 background-repeat: no-repeat;
@@ -57,68 +61,89 @@
                         <div class="text-2xl text-slate-500 pt-8">One app. All your savings and investment needs.
                             Trusted by<br>individuals, HNIs, and corporates.
                         </div>
-                        <div class="flex justify-center pt-12"><button
-                                class="text-white w-55 shadow-lg shadow-blue-200 font-bold bg-blue-600 rounded-lg py-3 px-5">Start
-                                building wealth</button>
+                        <div class="flex justify-center pt-12">
+                            <button
+                                class="text-white w-55 shadow-lg shadow-blue-200 font-bold bg-blue-600 rounded-lg py-3 px-5 hover:shadow-xl">
+                                <a href="https://my.cowrywise.com/signup">Start
+                                    building wealth</a></button>
                         </div>
                     </div>
                 </div>
             </section>
         </section>
+
+        <!--TEXT 1-->
         <section class="flex justify-between items-center pt-15 my-20 mx-5 border-t border-gray-200">
             <div class="text-6xl text-blue-950">How would you<br>like to grow?</div>
             <div class="text-lg text-blue-950">All your wealth-building tools, finally in one app. Save
                 <br>automatically for the things you care about and grow
                 <br>your wealth the smart way.
             </div>
-            <button class="text-white shadow-lg shadow-blue-200 font-bold bg-blue-600 rounded-lg py-2.5 px-5.5">Start
-                now</button>
+            <button
+                class="text-white shadow-lg shadow-blue-200 font-bold bg-blue-600 rounded-lg py-2.5 px-5.5 hover:shadow-xl">
+                <a href="https://my.cowrywise.com/signup">Start
+                    now</a></button>
         </section>
 
+        <!--SAVING OPTIONS-->
         <section class="grid grid-cols-3 mx-5 gap-8 pb-20 border-b border-gray-200">
-            <div class="p-5 w-full h-110 rounded-3xl relative bg-gray-100" style="background-image: url('./assets/images/grid-1.webp');
-            background-size: contain;
-            background-repeat: no-repeat;
-            background-position: right bottom;">
-                <div class="text-blue-950 text-xl font-semibold">Savings →</div>
-                <div class="flex items-center absolute bottom-3 w-[90%] gap-5 bg-white p-5 rounded-3xl">
-                    <div class="w-12 h-12 text-2xl rounded-full bg-gray-200"></div>
-                    <div class="text-sm text-gray-400">Automate savings for your important
-                        <br>goals, from simple milestones to big
-                        <br>dreams and earn steady returns.
+
+            <!--SAVINGS CARD-->
+            <div class="p-5 w-full h-110 rounded-3xl relative bg-gray-100 overflow-hidden">
+                <a href="https://cowrywise.com/save">
+                    <div class="text-blue-950 text-xl font-semibold hover:text-blue-600">Savings →</div>
+                    <div class="h-100" style="background-image: url('./assets/images/grid-1.webp');
+                    background-size: cover;
+                    transform: translate(70px, -10px);
+                    background-repeat: no-repeat;"></div>
+
+                    <div class="flex items-center absolute bottom-3 w-[90%] gap-5 bg-white p-5 rounded-3xl">
+                        <div class="w-12 h-12 text-2xl rounded-full bg-gray-200"></div>
+                        <div class="text-sm text-gray-400">Automate savings for your important
+                            <br>goals, from simple milestones to big
+                            <br>dreams and earn steady returns.
+                        </div>
                     </div>
-                </div>
+                </a>
             </div>
 
-            <div class="p-5 w-full h-110 rounded-3xl relative bg-gray-100" style="background-image: url('./assets/images/grid-2.webp');
+            <!--MUTUALS CARD-->
+            <div class="p-5 w-full h-110 rounded-3xl relative bg-gray-100 overflow-hidden">
+                <a href="https://cowrywise.com/mutual-funds">
+                    <div class="text-blue-950 text-xl font-semibold hover:text-blue-600">Mutual Funds →</div>
+                    <div class="h-100" style="background-image: url('./assets/images/grid 2.webp');
+            background-size: cover;
+            transform: translate(70px, -10px);
+            background-repeat: no-repeat;"></div>
+                    <div class="flex items-center absolute bottom-3 w-[90%] gap-5 bg-white p-5 rounded-3xl">
+                        <div class="w-12 h-12 text-2xl rounded-full bg-gray-200"></div>
+                        <div class="text-sm text-gray-400">Smart returns without guesswork. Our
+                            <br>mutual funds handle it, letting you
+                            <br>focus on your goals.
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!--STOCKS CARD-->
+            <a href="https://cowrywise.com/stocks">
+                <div class="p-5 w-full h-110 rounded-3xl relative bg-gray-100" style="background-image: url('./assets/images/grid-3.webp');
             background-size: cover;
             background-repeat: no-repeat;
             background-position: bottom right;">
-                <div class="text-blue-950 text-xl font-semibold">Mutual Funds →</div>
-                <div class="flex items-center absolute bottom-3 w-[90%] gap-5 bg-white p-5 rounded-3xl">
-                    <div class="w-12 h-12 text-2xl rounded-full bg-gray-200"></div>
-                    <div class="text-sm text-gray-400">Smart returns without guesswork. Our
-                        <br>mutual funds handle it, letting you
-                        <br>focus on your goals.
+                    <div class="text-blue-950 text-xl font-semibold hover:text-blue-600">Stocks →</div>
+                    <div class="flex items-center absolute bottom-3 w-[90%] gap-5 bg-white p-5 rounded-3xl">
+                        <div class="w-12 h-12 text-2xl rounded-full bg-gray-200"></div>
+                        <div class="text-sm text-gray-400">Co-own Nigeria's top companies, from
+                            <br>market leaders to newcomers and
+                            <br>grow with them.
+                        </div>
                     </div>
                 </div>
-            </div>
-
-            <div class="p-5 w-full h-110 rounded-3xl relative bg-gray-100" style="background-image: url('./assets/images/grid-3.webp');
-            background-size: cover;
-            background-repeat: no-repeat;
-            background-position: bottom right;">
-                <div class="text-blue-950 text-xl font-semibold">Stocks →</div>
-                <div class="flex items-center absolute bottom-3 w-[90%] gap-5 bg-white p-5 rounded-3xl">
-                    <div class="w-12 h-12 text-2xl rounded-full bg-gray-200"></div>
-                    <div class="text-sm text-gray-400">Co-own Nigeria's top companies, from
-                        <br>market leaders to newcomers and
-                        <br>grow with them.
-                    </div>
-                </div>
-            </div>
+            </a>
         </section>
 
+        <!--TEXT 2-->
         <section class="flex justify-between items-center pt-15 my-20 mx-5">
             <div class="text-6xl text-blue-950">Built on trust.<br>Backed by results.</div>
             <div class="text-lg text-blue-950">We handle money the way it should be, <b>responsibly</b> . We're
@@ -126,8 +151,401 @@
                 <br>tricks, no risky plays, just access to assets designed to grow
                 <br>your wealth the right way.
             </div>
-            <button class="text-white shadow-lg shadow-blue-200 font-bold bg-blue-600 rounded-lg py-2.5 px-5.5">Start
-                investing</button>
+            <button
+                class="text-white shadow-lg shadow-blue-200 font-bold bg-blue-600 rounded-lg py-2.5 px-5.5 hover:shadow-xl"><a
+                    href="https://my.cowrywise.com/signup">Start
+                    investing</a></button>
+        </section>
+
+        <!--FLEX CONTAINER-->
+        <section class="grid grid-cols-[1.3fr_1fr_1fr] items-center gap-5 w-full px-5 h-[560px]">
+
+            <!--LEFT CARD-->
+            <div class="h-full bg-gray-200 w-full relative rounded-3xl overflow-hidden">
+                <div class="h-full" style="background-image: url('./assets/images/Screenshot_25-11-2026_113240_cowrywise.com.jpeg');
+            background-size: 80%;
+            background-repeat: no-repeat;
+            background-position: bottom;">
+                    <img src="assets/images/Screenshot_26-11-2026_95738_cowrywise.com.jpeg" alt=""
+                        class="-bottom-18 absolute w-50 h-50 -left-18">
+                </div>
+            </div>
+
+            <!--MIDDLE CARD-->
+            <div class="flex flex-col gap-5 w-full">
+
+                <div class="bg-gray-200 p-5 rounded-3xl w-full">
+                    <div class="text-blue-950 font-semibold text-2xl">Grow with clarity,</div>
+                    <div class="text-slate-500 font-semibold text-2xl">not confusion.</div>
+                    <div class="text-gray-500 pt-20 text-sm pb-3">What's better than watching your money grow
+                        <br>in real time? Tracking your investments,
+                        <br>savings, and returns without the guesswork.
+                    </div>
+                </div>
+
+                <div class="relative h-70 overflow-hidden rounded-3xl bg-gray-200" style="background-image: url('./assets/images/girl-face-model.webp');
+                    background-size: cover;
+                    background-repeat: no-repeat;
+                    background-position: bottom;">
+                    <img src="assets/images/s-coin-2.webp" alt="" class="-bottom-18 absolute w-50 h-50 -right-18">
+                </div>
+            </div>
+
+            <!--THIRD CARD-->
+            <div class="p-5 w-full h-full rounded-3xl relative bg-gray-200 overflow-hidden">
+                <div class="h-full" style="background-image: url('./assets/images/Screenshot_25-11-2026_113628_.jpeg');
+            background-size: contain;
+            background-repeat: no-repeat;
+            transform: translate(0, 50px);
+            background-position: center;">
+                </div>
+            </div>
+        </section>
+
+        <a href="https://cowrywise.com/security">
+            <div class="mx-5 my-10 text-blue-700 pb-30">Our approach to security &
+                regulation →</div>
+        </a>
+
+        <!--CAROUSEL CONTAINER-->
+        <section>
+            <div class="text-6xl text-blue-950 text-center border-t border-gray-200 pt-30">You name it, we've figured it
+                out.
+            </div>
+            <div class="grid grid-flow-col auto-cols-[460px] overflow-x-auto my-20 gap-8">
+
+                <div>
+                    <a href="https://cowrywise.com/signup">
+                        <div class="text-blue-600 font-bold text-5xl border border-gray-200 px-5 py-15 rounded-3xl">
+                            "<br>Automate and
+                            <br>build my savings
+                        </div>
+                    </a>
+                </div>
+
+                <div>
+                    <a href="https://cowrywise.com/signup">
+                        <div class="text-blue-600 font-bold text-5xl border border-gray-200 px-5 py-15 rounded-3xl">
+                            "<br>Access Naira &<br>USD investments</div>
+                    </a>
+                </div>
+
+                <div>
+                    <a href="https://cowrywise.com/signup">
+                        <div class="text-blue-600 font-bold text-5xl border border-gray-200 px-5 py-15 rounded-3xl">
+                            "<br>Get
+                            better returns<br>on my money</div>
+                    </a>
+                </div>
+
+                <div>
+                    <a href="https://cowrywise.com/sprout">
+                        <div class="text-blue-600 font-bold text-5xl border border-gray-200 px-5 py-15 rounded-3xl">
+                            "<br>Invest my<br>business cash</div>
+                    </a>
+                </div>
+
+                <div>
+                    <a href="https://cowrywise.com/signup">
+                        <div class="text-blue-600 font-bold text-5xl border border-gray-200 px-5 py-15 rounded-3xl">
+                            "<br>Invest in mutual<br>funds easily</div>
+                    </a>
+                </div>
+
+                <div>
+                    <a href="https://cowrywise.com/signup">
+                        <div class="text-blue-600 font-bold text-5xl border border-gray-200 px-5 py-21 rounded-3xl">
+                            "<br>Invest in stocks</div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!--SAVINGS SECTION-->
+        <section class="bg-linear-to-b from-blue-800 via-blue-700 to-blue-800 pb-20">
+            <div class="flex justify-between items-center px-5 py-20">
+                <div class="text-white text-6xl font-medium">Time really is<br>money</div>
+                <div class="text-blue-300"><span class="text-white">Sometimes the best time to invest was yesterday. The
+                        next best?<br>Today.
+                    </span> See how your money could’ve grown in hindsight and why
+                    <br>waiting costs more than you think.
+                </div>
+                <button
+                    class="text-blue-950 bg-white font-bold px-5 py-2 rounded-md hover:bg-blue-950 hover:text-white">
+                    <a href="https://cowrywise.com/signup">Start
+                        investing</a></button>
+            </div>
+
+            <div class="grid grid-flow-col auto-cols-auto h-50 m-5 gap-5">
+                <div class="text-blue-300 bg-blue-600 p-5 rounded-3xl w-full">If you invested <span
+                        class="text-white"><u class="underline-offset-4"> every month</u> ⌄</span>
+                    <div class="pl-8 text-white"><u class="underline-offset-4">3 years ago</u> ⌄</div>
+
+                    <div class="flex flex-row items-end gap-15">
+                        <div class=" ml-3 mt-20 text-white text-4xl border-b border-blue-400 pb-2">100,000</div>
+                        <button class="border border-blue-400 text-white text-lg py-1.5 px-4 rounded-xl">Naira <span
+                                class="text-blue-300">∨</span></button>
+                    </div>
+                </div>
+                <div class="text-green-700 bg-green-200 p-5 rounded-3xl w-full flex">
+                    <div class="flex flex-col gap-30 border-r border-green-300 pr-10">
+                        <div>Today, you'd have</div>
+                        <div class="text-5xl">₦4,301,674</div>
+                    </div>
+                    <div class="flex flex-col gap-30 pl-10">
+                        <div>..earned returns on Cowrywise</div>
+                        <div class="text-5xl">₦701,674</div>
+                    </div>
+                </div>
+                <div class="text-blue-300 bg-blue-600 p-5 rounded-3xl w-full pr-15">
+                    <div class="flex flex-col gap-30">
+                        <div>..earned with your bank</div>
+                        <div class="text-4xl">₦28,000</div>
+                    </div>
+                </div>
+            </div>
+            </div>
+            <div class="text-blue-300 text-sm pt-10 pl-5"><span class="text-green-600">✹ </span> Estimations are based
+                on the
+                average performance of conservative mutual funds on Cowrywise from 2019. Calculation excludes
+                processing fees.</div>
+        </section>
+
+        <!--VIDEO TESTIMONIES-->
+        <section class="my-30 mx-5">
+            <div class="flex justify-between">
+                <div class="text-blue-950 text-6xl">Millions of<br>customers can't be<br>wrong</div>
+                <div class="text-lg text-blue-950 mr-35">Your goals are personal. That's why over two million
+                    Nigerians
+                    <br>trust Cowrywise to help them grow, their way.
+                </div>
+            </div>
+
+            <div class="grid grid-flow-col auto-cols-[300px] items-start justify-end h-[500px] w-full my-30">
+                <!--VIDEO 1-->
+                <div class="h-[350px] w-[300px] overflow-hidden rounded-4xl translate-y-10 relative z-0">
+                    <video src="assets/videos/moyosoluwa.mp4" autoplay muted loop playsInline
+                        class="w-full h-full  object-cover object-[center_20%] absolute inset-0"></video>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-black/0 to-transparent"></div>
+
+                    <div class="absolute bottom-5 left-4 z-10 text-white">
+                        <h2 class="text-xl font-bold">"It impacted my finances<br>positively."</h2>
+                        <p class="text-sm">Moyosoluwa / customer since '21</p>
+                    </div>
+                </div>
+
+                <!--VIDEO 2-->
+                <div class="h-[350px] w-[300px] overflow-hidden rounded-4xl translate-y-20 -ml-5 relative z-10">
+                    <video src="assets/videos/conscience.mp4" autoplay muted loop playsInline
+                        class="w-full h-full rounded-4xl object-cover object-[center_40%] absolute inset-0"></video>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-black/0 to-transparent"></div>
+
+                    <div class="absolute bottom-5 left-4 z-10 text-white">
+                        <h2 class="text-xl font-bold">"Makes my money work<br>for me"</h2>
+                        <p class="text-sm">Conscience / customer since '20</p>
+                    </div>
+                </div>
+
+                <!--VIDEO 3-->
+                <div class="h-[350px] w-[300px] overflow-hidden rounded-4xl relative -ml-10 z-20">
+                    <video src="assets/videos/funmilola.mp4" autoplay muted loop playsInline
+                        class="w-full h-full rounded-4xl object-cover absolute inset-0"></video>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-black/0 to-transparent"></div>
+
+                    <div class="absolute bottom-5 left-4 z-10 text-white">
+                        <h2 class="text-xl font-bold">"Helped improve my<br>saving habits."</h2>
+                        <p class="text-sm">Funmilola / customer since '20</p>
+                    </div>
+                </div>
+
+                <!--VIDEO 4-->
+                <div class="h-[350px] w-[300px] overflow-hidden rounded-4xl relative translate-y-10 -ml-15 z-30">
+                    <video src="assets/videos/oyindamola.mp4" autoplay muted loop playsInline
+                        class="w-full h-full rounded-4xl object-cover object-[center_40%] absolute inset-0"></video>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-black/0 to-transparent"></div>
+
+                    <div class="absolute bottom-5 left-4 z-10 text-white">
+                        <h2 class="text-xl font-bold">"Helped me stay consistent"</h2>
+                        <p class="text-sm">Oyindamola / customer since '23</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--FOOTER TOP-->
+        <section>
+            <div class="text-center">
+                <div class="text-5xl text-gray-500 pb-5">Your future won't wait.</div>
+                <div class="text-6xl text-blue-600">→ Start growing today</div>
+            </div>
+
+            <div class="mt-20 mx-5 flex justify-between border-b border-gray-200 pb-20">
+                <div>
+                    <div class="text-yellow-500 text-xl">★ ★ ★ ★ ★</div>
+                    <div class="text-gray-500">Trusted by millions of Nigerians like you.</div>
+
+
+                    <div class="flex gap-5 mt-10">
+
+                        <!--PLAY STORE BUTTON-->
+                        <a href="https://cwry.se/app">
+                            <button
+                                class="flex items-center text-left bg-gray-100 border border-gray-200 py-1 px-5 rounded-2xl">
+
+                                <img src="assets/images/play store symbol.png" class="h-8 w-11 pr-3" alt="">
+                                <div>
+                                    <div class="text-gray-600 text-sm">Get it on</div>
+                                    <div class="text-base text-blue-950 font-semibold">Play Store</div>
+                                </div>
+                            </button></a>
+
+                        <!--APP STORE BUTTON-->
+                        <a href="https://cwry.se/app">
+                            <button
+                                class="flex items-center text-left bg-gray-100 border border-gray-200 py-1 px-5 rounded-2xl">
+                                <img src="assets/images/apple.svg" class="h-8 w-11 pr-3" alt="">
+                                <div>
+                                    <div class="text-gray-600 text-sm">Download on</div>
+                                    <div class="text-base text-blue-950 font-semibold">App Store</div>
+                                </div>
+                            </button></a>
+                    </div>
+                </div>
+
+
+
+                <!--LINKS-->
+                <div class="flex gap-12 mt-15 border-l border-gray-200 pl-40">
+                    <div class="flex flex-col gap-3">
+                        <div class="text-blue-950 font-semibold">Company</div>
+                        <div class="text-gray-500 text-sm flex flex-col gap-2">
+                            <a href="https://cowrywise.com/about" class="hover:text-blue-500">About Us</a>
+                            <a href="https://cowrywise.com/press" class="hover:text-blue-500">Press</a>
+                            <a href="https://cowrywise.com/careers" class="hover:text-blue-500">Careers</a>
+                            <a href="https://ambassadors.cowrywise.com/" class="hover:text-blue-500">Ambassadors</a>
+                            <a href="https://cowrywise.com/privacy" class="hover:text-blue-500">Privacy</a>
+                            <a href="https://cowrywise.com/terms" class="hover:text-blue-500">Terms</a>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col gap-3">
+                        <div class="text-blue-950 font-semibold">Product</div>
+                        <div class="text-gray-500 text-sm flex flex-col gap-2">
+                            <a href="https://cowrywise.com/save" class="hover:text-blue-500">Savings</a>
+                            <a href="https://cowrywise.com/mutual-funds" class="hover:text-blue-500">Mutual Funds</a>
+                            <a href="https://cowrywise.com/stocks" class="hover:text-blue-500">Stocks</a>
+                            <a href="https://kids.cowrywise.com/" class="hover:text-blue-500">Kids</a>
+                            <a href="https://cowrywise.com/embed" class="hover:text-blue-500">Embed API</a>
+                            <a href="https://cowrywise.com/sprout" class="hover:text-blue-500">Sprout</a>
+                            <a href="https://cowrywise.com/halal" class="hover:text-blue-500">Halal</a>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3">
+                        <div class="text-blue-950 font-semibold">Resources</div>
+                        <div class="text-gray-500 text-sm flex flex-col gap-2">
+                            <a href="https://cowrywise.frontify.com/" class="hover:text-blue-500">Media</a>
+                            <a href="https://cowrywise.com/security" class="hover:text-blue-500">Security</a>
+                            <a href="https://cowrywise.com/faq" class="hover:text-blue-500">FAQs</a>
+                            <a href="https://firebasestorage.googleapis.com/v0/b/cowrywise.appspot.com/o/IMS%2FCowrywise%20IMS%20Policy(Public).pdf?alt=media&token=54f31649-4364-4368-837f-fa9d86d6caad"
+                                class="hover:text-blue-500">IMS Policy</a>
+                            <a href="https://cowrywise.com/complaints" class="hover:text-blue-500">Complaints</a>
+                            <a href="https://cowrywise.com/vulnerability-disclosure"
+                                class="hover:text-blue-500">Vulnerability Policy</a>
+                            <a href="https://cowrywise.com/simplified" class="hover:text-blue-500">Simplified</a>
+                            <a href="https://engineering.cowrywise.com/" class="hover:text-blue-500">Engineering</a>
+                            <a href="https://learn.cowrywise.com/" class="hover:text-blue-500">Glossary</a>
+                            <a href="https://cowrywise.com/interest-tool" class="hover:text-blue-500">Estimate
+                                interest</a>
+                            <a href="https://cowrywise.com/stocks/news" class="hover:text-blue-500">NGX News</a>
+                            <a href="https://cowrywise.com/blog" class="hover:text-blue-500">Blog</a>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3">
+                        <div class="text-blue-950 font-semibold">Contact</div>
+                        <div class="text-gray-500 text-sm flex flex-col gap-2">
+                            <a href="https://cowrywise.frontify.com/"
+                                class="hover:text-blue-500">support@cowrywise.com</a>
+                            <a href="tel:07000COWRYWISE" class="hover:text-blue-500">07000COWRYWISE</a>
+                            <a href="https://wa.me/message/TCXFSJS3VKZPD1" class="hover:text-blue-500">WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--SOCIAL MEDIA AND ADDRESS-->
+        <section class="mx-5">
+            <div class="pt-10 opacity-60"><img src="assets/images/Screenshot_25-11-2026_16043_www.bing.com.jpeg" alt=""
+                    class="w-45 h-8"></div>
+            <div class="flex justify-between border-b border-gray-200 pb-13">
+                <div class="pt-15 text-gray-600">🇳🇬 5C Reverend Ogunbiyi Street, Ikeja GRA, Lagos Nigeria.</div>
+                <div class="flex gap-5">
+                    <button
+                        class="flex items-center text-left shadow-sm bg-white border border-gray-200 mt-10 py-3 px-3 rounded-xl">
+                        <img src="assets/images/cowrywise license logo.png" class="h-10 w-13 pr-3" alt="">
+                        <div>
+                            <div class="text-gray-600 text-sm">Cowrywise</div>
+                            <div class="text-sm text-blue-950 font-semibold">Licensed Fund Manager</div>
+                        </div>
+                    </button>
+                    <button
+                        class="flex items-center text-left shadow-sm bg-white border border-gray-200 mt-10 py-3 px-3 rounded-xl">
+                        <img src="assets/images/cowrywise license logo.png" class="h-10 w-13 pr-3" alt="">
+                        <div>
+                            <div class="text-gray-600 text-sm">CFTL Digital</div>
+                            <div class="text-sm text-blue-950 font-semibold">Licensed Digital Sub-broker</div>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!--RIGHTS SECTION-->
+        <section class="text-[13px] text-gray-400 ml-5 mt-13 flex flex-col space-y-4">
+            <div>Cowrywise Financial Technology Limited (“Cowrywise”) is a Fund/Portfolio Manager duly licensed by the
+                Securities and Exchange Commission (SEC) of Nigeria, with License #1940 and its sister company, CFTL
+                Digital <br>Services Limited, is a Digital Sub-Broker duly licensed by the SEC, with License #3005.
+            </div>
+
+            <div>Our mutual funds are managed by our fund management partners and made available to our
+                clients through our
+                web and mobile applications. The fund manager for each mutual fund is disclosed on every mutual fund’s
+                <br>profile page. Any historical returns or expected returns are hypothetical in nature and may not
+                reflect
+                actual future performance. <a href="https://cowrywise.com/mutual-funds" class="text-blue-500">View full
+                    list of available mutual funds on Cowrywise.</a>
+            </div>
+
+            <div>The content on this website does not constitute a complete description of Cowrywise’s fund
+                management
+                services. By creating a Cowrywise account, you accept Cowrywise’s
+                <a href="https://cowrywise.com/terms" class="text-blue-500">Terms of Use</a> and
+                <a href="https://cowrywise.com/privacy" class="text-blue-500">Privacy Policy</a> , and
+                by using<br>the stocks feature on Cowrywise, you accept CFTL Digital's
+                <a href="https://cowrywise.com/terms" class="text-blue-500">Terms of Use</a>
+                and <a href="https://cowrywise.com/privacy" class="text-blue-500">Privacy Policy</a> .
+            </div>
+
+            <div>Google Play and the Google Play logo are trademarks of Google LLC. Apple, the Apple logo,
+                and iPhone are trademarks of Apple Inc. registered in the U.S.
+            </div>
+
+            <div>© 2026 Cowrywise Financial Technology. All rights reserved. RC 1419869.
+                <a href="https://cdn.cowrywise.com/images/license/COWRYWISE-FINANCIAL-TECHNOLOGY-LIMITED-AUDIT-COMPLAINCE-TRUSTMARK.png"
+                    class="text-blue-500">NDPC Audited and Compliant</a> .
+            </div>
+
+            <div class="flex relative items-center justify-center my-5">
+                <span class="text-gray-500">We use cookies on our website to help us provide the best
+                    browsing experience. By continuing to use
+                    our website you are deemed to have agreed to the use of cookies.
+                </span>
+                <span class="absolute right-0">
+                    <a href="https://cowrywise.com/privacy" class="font-bold pr-2">LEARN MORE</a>
+                    <b class="text-blue-500">OK</b>
+                </span>
+                <span></span>
+            </div>
         </section>
     </main>
 </body>
